@@ -1,0 +1,116 @@
+/* layout.css */
+header {
+  background: var(--header-bg);
+  color: var(--text);
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.brand:hover { opacity: 0.9; text-decoration: none; }
+
+.brand-logo {
+  height: 76px;
+  width: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+#main-nav {
+  background: var(--nav-bg);
+  position: sticky;
+  top: 100px;
+  z-index: 40;
+  border-bottom: 1px solid var(--border);
+}
+
+#nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 0;
+}
+
+.nav-link {
+  display: block;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 16px 4px;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition), border-color var(--transition);
+}
+.nav-link:hover { color: var(--text); text-decoration: none; }
+.nav-link.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+footer {
+  background: #171717;
+  color: #A3A3A3;
+  padding: 48px 0;
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.footer-brand { color: #FFFFFF; }
+
+.footer-nav {
+  display: flex;
+  gap: 24px;
+}
+.footer-nav a { color: #A3A3A3; text-decoration: none; transition: color var(--transition); }
+.footer-nav a:hover { color: #FFFFFF; }
+
+.footer-copy { color: #525252; }
+
+.page { display: none; }
+.page.active { display: block; min-height: 60vh; }
+
+.page-content {
+  padding: 64px 24px;
+}
+
+.page-header {
+  margin-bottom: 48px;
+}
+.page-header h1 { font-size: 2.5rem; margin-bottom: 12px; }
+.page-header p { color: var(--muted); font-size: 1.1rem; }
+
+@media (max-width: 768px) {
+  .header-inner { flex-direction: column; text-align: center; gap: 16px; }
+  .footer-inner { flex-direction: column; text-align: center; }
+  #nav-list { flex-wrap: wrap; justify-content: center; gap: 16px; }
+  .nav-link { padding: 12px 8px; font-size: 0.9rem; }
+  .menu-btn { display: flex; }
+  #main-nav { top: 148px; }
+}

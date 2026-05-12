@@ -1,0 +1,33 @@
+{
+  "name": "booknest-backend",
+  "version": "1.0.0",
+  "description": "BookNest REST API Node.js + Express + MongoDB",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "kill-port 5050 && nodemon src/server.js"
+  },
+  "keywords": [
+    "booknest",
+    "express",
+    "mongodb",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "express-validator": "*",
+    "jsonwebtoken": "*",
+    "mongoose": "*",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "kill-port": "^2.0.1",
+    "nodemon": "*"
+  }
+}

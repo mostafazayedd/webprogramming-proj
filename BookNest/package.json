@@ -1,0 +1,12 @@
+{
+  "name": "booknest",
+  "version": "1.0.0",
+  "description": "BookNest  MERN stack online bookstore",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "npx http-server frontend -p 3000 -c-1",
+    "seed": "cd backend && node src/utils/seed.js",
+    "install:backend": "cd backend && npm install"
+  }
+}
